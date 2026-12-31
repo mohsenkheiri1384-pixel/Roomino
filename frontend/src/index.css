@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { direction: rtl; }
+  body { @apply font-vazir bg-white text-gray-800 antialiased; }
+  input[type="number"], .price {
+    direction: ltr;
+    text-align: right;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-cyan-900 hover:bg-black text-white font-bold py-2 px-5 rounded-lg transition duration-500;
+  }
+  .btn-gold {
+    @apply bg-yellow-500 hover:bg-yellow-600 text-black font-bold py-2 px-5 rounded-lg transition;
+  }
+  .btn-outline {
+    @apply border bg-gray-300 border-cyan-900 text-cyan-900 hover:bg-gray-500 font-semibold py-2 px-5 rounded-lg transition;
+  }
+  .btn-danger {
+    @apply border border-red-500 text-red-500 hover:bg-red-50 font-semibold py-2 px-5 rounded-lg transition;
+  }
+  .input-field {
+    @apply w-full px-4 py-2.5 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-black/30 focus:border-cyan-900 transition;
+  }
+  .card {
+    @apply bg-white rounded-2xl shadow-sm hover:shadow-lg transition duration-300 overflow-hidden;
+  }
+  .properties-grid {
+    @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6;
+  }
+  .hero-bg {
+    @apply min-h-[65vh] flex items-center justify-center text-center px-4 bg-cover bg-center;
+    background-image: linear-gradient(rgba(0,0,0,0.25), rgba(22,163,74,0.35)), url('/photo_2026.jpg');
+  }
+}
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-thumb { @apply bg-primary-light rounded-full; }
+::-webkit-scrollbar-track { @apply bg-gray-100; }
