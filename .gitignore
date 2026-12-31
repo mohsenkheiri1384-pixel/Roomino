@@ -19,6 +19,7 @@ build/
 
 # Environment
 .env
+backend/.env
 .env.local
 *.log
 
@@ -30,3 +31,4 @@ build/
 # OS
 .DS_Store
 Thumbs.db
+
